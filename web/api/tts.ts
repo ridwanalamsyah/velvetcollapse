@@ -4,7 +4,7 @@
 // speechSynthesis voice happens to be installed on the reader's device
 // (often missing an Indonesian voice entirely, or robotic-sounding).
 //
-// Required Vercel env var: GOOGLE_TTS_API_KEY
+// Required env var (Cloudflare secret): GOOGLE_TTS_API_KEY
 //   1. console.cloud.google.com -> create/select a project
 //   2. Enable "Cloud Text-to-Speech API"
 //   3. APIs & Services -> Credentials -> Create API Key
